@@ -271,8 +271,8 @@ wheels = [
 
 [[package]]
 name = "ngio-collections"
-version = "0.2.0"
-source = { git = "https://github.com/BioVisionCenter/ngio-collections?rev=159b31e247d843a49730a01cbe06130a10914eab#159b31e247d843a49730a01cbe06130a10914eab" }
+version = "0.2.1"
+source = { git = "https://github.com/BioVisionCenter/ngio-collections?rev=v0.2.1#921e7a90a80554f61a46d11b3ec672d607002fc3" }
 
 [package.optional-dependencies]
 validate = [
@@ -591,7 +591,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "ngio-collections", extras = ["validate"], git = "https://github.com/BioVisionCenter/ngio-collections?rev=159b31e247d843a49730a01cbe06130a10914eab" },
+    { name = "ngio-collections", extras = ["validate"], git = "https://github.com/BioVisionCenter/ngio-collections?rev=v0.2.1" },
     { name = "numpy", specifier = ">=2.5.4" },
     { name = "requests", specifier = ">=2.34.2,<2.35.0" },
     { name = "zarr", specifier = ">=3.4.0,<3.5.0" },
